@@ -1,1 +1,1 @@
-&Copy; 2021 | Denny
+&copy; 2021 | Denny
